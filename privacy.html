@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Orion ADHD Companion</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #e0e0e0;
+            background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid rgba(255, 215, 0, 0.3);
+        }
+
+        .header h1 {
+            color: #FFD700;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+        }
+
+        .header p {
+            color: #a0a0a0;
+            font-size: 1.1em;
+        }
+
+        .language-toggle {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .language-toggle button {
+            background: rgba(255, 215, 0, 0.2);
+            border: 2px solid #FFD700;
+            color: #FFD700;
+            padding: 10px 30px;
+            margin: 0 10px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: all 0.3s ease;
+        }
+
+        .language-toggle button:hover {
+            background: rgba(255, 215, 0, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .language-toggle button.active {
+            background: #FFD700;
+            color: #0f2027;
+            font-weight: bold;
+        }
+
+        .content {
+            display: none;
+        }
+
+        .content.active {
+            display: block;
+        }
+
+        .section {
+            margin-bottom: 30px;
+            padding: 25px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 15px;
+            border-left: 4px solid #FFD700;
+        }
+
+        .section h2 {
+            color: #FFD700;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+
+        .section p, .section ul {
+            color: #d0d0d0;
+            font-size: 1.05em;
+            line-height: 1.8;
+        }
+
+        .section ul {
+            margin-left: 20px;
+            list-style-type: none;
+        }
+
+        .section ul li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .section ul li:before {
+            content: "•";
+            color: #FFD700;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 2px solid rgba(255, 215, 0, 0.3);
+            color: #a0a0a0;
+        }
+
+        .footer a {
+            color: #FFD700;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+
+            .header h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 Orion</h1>
+            <p>ADHD Companion - Privacy Policy</p>
+        </div>
+
+        <div class="language-toggle">
+            <button onclick="showLanguage('en')" id="btn-en" class="active">English</button>
+            <button onclick="showLanguage('zh')" id="btn-zh">中文</button>
+        </div>
+
+        <!-- English Content -->
+        <div id="content-en" class="content active">
+            <div class="section">
+                <h2>Last updated: January 2026</h2>
+                <p>Orion ("we", "us", "the app") respects your privacy. This policy explains what we collect, why we collect it, and the choices you have.</p>
+            </div>
+
+            <div class="section">
+                <h2>1. Information we collect</h2>
+                <p>We may collect:</p>
+                <ul>
+                    <li>Account info: email address or an anonymous user ID</li>
+                    <li>User content: tasks, logs, finance records, and reminder settings you enter</li>
+                    <li>Usage data: in-app events (e.g., feature usage) via Firebase Analytics (if enabled)</li>
+                    <li>Crash data: device diagnostics and error traces via Firebase Crashlytics</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>2. Why we collect it</h2>
+                <p>We use the information to:</p>
+                <ul>
+                    <li>Sync your data across devices (when you sign in)</li>
+                    <li>Generate insights and visualizations</li>
+                    <li>Diagnose and fix crashes</li>
+                    <li>Improve the app experience</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>3. How we store it</h2>
+                <ul>
+                    <li><strong>On-device:</strong> your data is stored locally in an Isar database on your device by default</li>
+                    <li><strong>Cloud sync (optional):</strong> only after you sign in, data may be uploaded to your private Firebase Firestore path</li>
+                    <li><strong>Crash reports:</strong> Crashlytics collects diagnostic data and stack traces; it does not intentionally include your task content</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>4. Your choices</h2>
+                <p>You can always:</p>
+                <ul>
+                    <li>Use Orion offline without signing in</li>
+                    <li>Sign out to stop cloud sync</li>
+                    <li>Disable sound/animations in Settings</li>
+                    <li>Clear local data or delete your account from the Profile screen</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>5. Third-party services</h2>
+                <p>We use Firebase (Google) for authentication, optional cloud sync, analytics, and crash reporting. We do not sell your personal data.</p>
+            </div>
+
+            <div class="section">
+                <h2>6. Security</h2>
+                <p>We use reasonable technical and organizational measures to protect your data. No method of transmission or storage is 100% secure.</p>
+            </div>
+
+            <div class="section">
+                <h2>7. Children</h2>
+                <p>Orion is not intended for children under 13, and we do not knowingly collect personal information from children under 13.</p>
+            </div>
+
+            <div class="section">
+                <h2>8. Changes</h2>
+                <p>We may update this policy from time to time. Material changes will be communicated in-app or by email if applicable.</p>
+            </div>
+
+            <div class="section">
+                <h2>9. Contact</h2>
+                <p>Questions? Contact us via:</p>
+                <ul>
+                    <li>Contact email: <a href="mailto:orion.serena@outlook.com">orion.serena@outlook.com</a></li>
+                    <li>Support email: <a href="mailto:orion.serena@outlook.com">orion.serena@outlook.com</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Chinese Content -->
+        <div id="content-zh" class="content">
+            <div class="section">
+                <h2>最后更新：2026年1月</h2>
+                <p>Orion（"我们"、"本应用"）重视您的隐私。本隐私政策说明我们如何收集、使用和保护您的个人信息。</p>
+            </div>
+
+            <div class="section">
+                <h2>1. 我们收集什么信息</h2>
+                <p>我们可能收集以下信息：</p>
+                <ul>
+                    <li>账号信息：邮箱地址或匿名用户ID</li>
+                    <li>用户内容：您自愿输入的任务、日志、财务记录和提醒设置</li>
+                    <li>使用数据：通过 Firebase Analytics 收集的应用内操作事件（如页面浏览、功能使用）</li>
+                    <li>崩溃信息：通过 Firebase Crashlytics 收集的匿名设备信息和错误堆栈</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>2. 我们为何收集信息</h2>
+                <p>我们收集信息用于：</p>
+                <ul>
+                    <li>同步您在多个设备间的数据</li>
+                    <li>生成数据可视化和洞察</li>
+                    <li>定位和修复应用崩溃</li>
+                    <li>改进应用体验和功能</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>3. 我们如何存储信息</h2>
+                <ul>
+                    <li><strong>本地存储：</strong>所有数据默认保存在您设备的 Isar 数据库中，仅您可以访问</li>
+                    <li><strong>云端同步：</strong>仅在您登录账号后，数据才会上传到您专属的 Firebase Firestore 路径</li>
+                    <li><strong>崩溃报告：</strong>Crashlytics 仅上传匿名堆栈和设备信息，不包含任务内容或个人身份信息</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>4. 您可以控制什么</h2>
+                <p>您始终可以：</p>
+                <ul>
+                    <li>在设置中关闭声音、动画等功能</li>
+                    <li>退出账号以停止云端同步</li>
+                    <li>在"个人协议中心"导出数据后清空账户</li>
+                    <li>删除应用以移除所有本地数据</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>5. 第三方共享</h2>
+                <p>我们仅使用以下第三方服务：</p>
+                <ul>
+                    <li>Firebase（Google）：用于身份认证、数据同步、分析和崩溃报告</li>
+                    <li>除 Firebase 之外，我们不向其他第三方分享您的数据</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>6. 数据安全</h2>
+                <p>我们采取合理的技术和管理措施保护您的数据，但请注意，没有任何互联网传输方式或电子存储方法是100%安全的。</p>
+            </div>
+
+            <div class="section">
+                <h2>7. 儿童隐私</h2>
+                <p>本应用不针对13岁以下儿童。我们不会有意收集13岁以下儿童的个人信息。</p>
+            </div>
+
+            <div class="section">
+                <h2>8. 政策更新</h2>
+                <p>我们可能不时更新本隐私政策。重大变更将通过应用内通知或电子邮件告知您。</p>
+            </div>
+
+            <div class="section">
+                <h2>9. 联系我们</h2>
+                <p>如果您对本隐私政策有任何疑问，请通过以下方式联系我们：</p>
+                <ul>
+                    <li>联系邮箱：<a href="mailto:orion.serena@outlook.com">orion.serena@outlook.com</a></li>
+                    <li>支持邮箱：<a href="mailto:orion.serena@outlook.com">orion.serena@outlook.com</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2026 Orion ADHD Companion. All rights reserved.</p>
+            <p><a href="terms.html">Terms of Service</a> | <a href="mailto:orion.serena@outlook.com">Contact Us</a></p>
+        </div>
+    </div>
+
+    <script>
+        function showLanguage(lang) {
+            // Hide all content
+            document.querySelectorAll('.content').forEach(el => {
+                el.classList.remove('active');
+            });
+
+            // Remove active state from all buttons
+            document.querySelectorAll('.language-toggle button').forEach(btn => {
+                btn.classList.remove('active');
+            });
+
+            // Show selected content
+            document.getElementById('content-' + lang).classList.add('active');
+            document.getElementById('btn-' + lang).classList.add('active');
+        }
+    </script>
+</body>
+</html>
